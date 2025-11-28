@@ -1,0 +1,5 @@
+# Created at 2025-11-21T16:30:23.769
+Boot Manifest-JAR contains absolute paths in classpath 'G:\com.CRM.VTiger\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

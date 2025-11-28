@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results retried="4" ignored="0" total="6" passed="2" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[LE_001  Test method Started]]>
+    </line>
+    <line>
+      <![CDATA[LE_001  Test method Started]]>
+    </line>
+    <line>
+      <![CDATA[LE_001Test method skipped]]>
+    </line>
+    <line>
+      <![CDATA[LE_001Test method skipped]]>
+    </line>
+    <line>
+      <![CDATA[LE_001  Test method Started]]>
+    </line>
+    <line>
+      <![CDATA[LE_001  Test method Started]]>
+    </line>
+    <line>
+      <![CDATA[LE_001Test method skipped]]>
+    </line>
+    <line>
+      <![CDATA[LE_001Test method skipped]]>
+    </line>
+    <line>
+      <![CDATA[LE_001  Test method Started]]>
+    </line>
+    <line>
+      <![CDATA[LE_001  Test method Started]]>
+    </line>
+    <line>
+      <![CDATA[LE_001Test method Successfully Executed]]>
+    </line>
+    <line>
+      <![CDATA[LE_001Test method Successfully Executed]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-11-21T17:59:02 IST" name="Suite" finished-at="2025-11-21T17:59:36 IST" duration-ms="34007">
+    <groups>
+      <group name="Sanity">
+        <method signature="TC_001Test.LE_001()[pri:0, instance:TestCaseRepo.TC_001Test@57c758ac]" name="LE_001" class="TestCaseRepo.TC_001Test"/>
+        <method signature="TC_001Test.LE_001()[pri:0, instance:TestCaseRepo.TC_001Test@56620197]" name="LE_001" class="TestCaseRepo.TC_001Test"/>
+      </group> <!-- Sanity -->
+      <group name="Smoke">
+        <method signature="TC_001Test.LE_001()[pri:0, instance:TestCaseRepo.TC_001Test@57c758ac]" name="LE_001" class="TestCaseRepo.TC_001Test"/>
+        <method signature="TC_001Test.LE_001()[pri:0, instance:TestCaseRepo.TC_001Test@56620197]" name="LE_001" class="TestCaseRepo.TC_001Test"/>
+      </group> <!-- Smoke -->
+    </groups>
+    <test started-at="2025-11-21T17:59:02 IST" name="Test1" finished-at="2025-11-21T17:59:34 IST" duration-ms="31951">
+      <class name="TestCaseRepo.TC_001Test">
+        <test-method is-config="true" signature="browserLaunch(java.lang.String)[pri:0, instance:TestCaseRepo.TC_001Test@57c758ac]" started-at="2025-11-21T17:59:02 IST" name="browserLaunch" finished-at="2025-11-21T17:59:04 IST" duration-ms="1749" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserLaunch -->
+        <test-method is-config="true" signature="loginOperation()[pri:0, instance:TestCaseRepo.TC_001Test@57c758ac]" started-at="2025-11-21T17:59:04 IST" name="loginOperation" finished-at="2025-11-21T17:59:04 IST" duration-ms="187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginOperation -->
+        <test-method retried="true" signature="LE_001()[pri:0, instance:TestCaseRepo.TC_001Test@57c758ac]" started-at="2025-11-21T17:59:04 IST" name="LE_001" finished-at="2025-11-21T17:59:10 IST" duration-ms="6517" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at TestCaseRepo.TC_001Test.LE_001(TC_001Test.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1095)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:619)
+at java.base/java.lang.Thread.run(Thread.java:1447)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+            <line>
+              <![CDATA[LE_001  Test method Started]]>
+            </line>
+            <line>
+              <![CDATA[LE_001Test method skipped]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- LE_001 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:TestCaseRepo.TC_001Test@57c758ac]" started-at="2025-11-21T17:59:10 IST" name="logoutOperation" finished-at="2025-11-21T17:59:14 IST" duration-ms="3140" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="loginOperation()[pri:0, instance:TestCaseRepo.TC_001Test@57c758ac]" started-at="2025-11-21T17:59:14 IST" name="loginOperation" finished-at="2025-11-21T17:59:14 IST" duration-ms="121" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginOperation -->
+        <test-method retried="true" signature="LE_001()[pri:0, instance:TestCaseRepo.TC_001Test@57c758ac]" started-at="2025-11-21T17:59:14 IST" name="LE_001" finished-at="2025-11-21T17:59:20 IST" duration-ms="6380" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at TestCaseRepo.TC_001Test.LE_001(TC_001Test.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1095)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:619)
+at java.base/java.lang.Thread.run(Thread.java:1447)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+            <line>
+              <![CDATA[LE_001  Test method Started]]>
+            </line>
+            <line>
+              <![CDATA[LE_001Test method skipped]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- LE_001 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:TestCaseRepo.TC_001Test@57c758ac]" started-at="2025-11-21T17:59:20 IST" name="logoutOperation" finished-at="2025-11-21T17:59:23 IST" duration-ms="3123" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="loginOperation()[pri:0, instance:TestCaseRepo.TC_001Test@57c758ac]" started-at="2025-11-21T17:59:23 IST" name="loginOperation" finished-at="2025-11-21T17:59:23 IST" duration-ms="125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginOperation -->
+        <test-method signature="LE_001()[pri:0, instance:TestCaseRepo.TC_001Test@57c758ac]" started-at="2025-11-21T17:59:23 IST" name="LE_001" finished-at="2025-11-21T17:59:31 IST" duration-ms="7300" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[LE_001  Test method Started]]>
+            </line>
+            <line>
+              <![CDATA[LE_001Test method Successfully Executed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- LE_001 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:TestCaseRepo.TC_001Test@57c758ac]" started-at="2025-11-21T17:59:31 IST" name="logoutOperation" finished-at="2025-11-21T17:59:34 IST" duration-ms="2995" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestCaseRepo.TC_001Test@57c758ac]" started-at="2025-11-21T17:59:34 IST" name="closeBrowser" finished-at="2025-11-21T17:59:34 IST" duration-ms="163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- TestCaseRepo.TC_001Test -->
+    </test> <!-- Test1 -->
+    <test started-at="2025-11-21T17:59:02 IST" name="Test2" finished-at="2025-11-21T17:59:36 IST" duration-ms="34007">
+      <class name="TestCaseRepo.TC_001Test">
+        <test-method is-config="true" signature="createDBConnection()[pri:0, instance:TestCaseRepo.TC_001Test@56620197]" started-at="2025-11-21T17:59:02 IST" name="createDBConnection" finished-at="2025-11-21T17:59:02 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createDBConnection -->
+        <test-method is-config="true" signature="browserLaunch(java.lang.String)[pri:0, instance:TestCaseRepo.TC_001Test@56620197]" started-at="2025-11-21T17:59:02 IST" name="browserLaunch" finished-at="2025-11-21T17:59:04 IST" duration-ms="1800" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserLaunch -->
+        <test-method is-config="true" signature="loginOperation()[pri:0, instance:TestCaseRepo.TC_001Test@56620197]" started-at="2025-11-21T17:59:04 IST" name="loginOperation" finished-at="2025-11-21T17:59:06 IST" duration-ms="1979" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginOperation -->
+        <test-method retried="true" signature="LE_001()[pri:0, instance:TestCaseRepo.TC_001Test@56620197]" started-at="2025-11-21T17:59:06 IST" name="LE_001" finished-at="2025-11-21T17:59:11 IST" duration-ms="4915" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at TestCaseRepo.TC_001Test.LE_001(TC_001Test.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1095)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:619)
+at java.base/java.lang.Thread.run(Thread.java:1447)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+            <line>
+              <![CDATA[LE_001  Test method Started]]>
+            </line>
+            <line>
+              <![CDATA[LE_001Test method skipped]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- LE_001 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:TestCaseRepo.TC_001Test@56620197]" started-at="2025-11-21T17:59:11 IST" name="logoutOperation" finished-at="2025-11-21T17:59:14 IST" duration-ms="3104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="loginOperation()[pri:0, instance:TestCaseRepo.TC_001Test@56620197]" started-at="2025-11-21T17:59:14 IST" name="loginOperation" finished-at="2025-11-21T17:59:14 IST" duration-ms="125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginOperation -->
+        <test-method retried="true" signature="LE_001()[pri:0, instance:TestCaseRepo.TC_001Test@56620197]" started-at="2025-11-21T17:59:14 IST" name="LE_001" finished-at="2025-11-21T17:59:20 IST" duration-ms="6226" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at TestCaseRepo.TC_001Test.LE_001(TC_001Test.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1095)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:619)
+at java.base/java.lang.Thread.run(Thread.java:1447)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+            <line>
+              <![CDATA[LE_001  Test method Started]]>
+            </line>
+            <line>
+              <![CDATA[LE_001Test method skipped]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- LE_001 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:TestCaseRepo.TC_001Test@56620197]" started-at="2025-11-21T17:59:20 IST" name="logoutOperation" finished-at="2025-11-21T17:59:23 IST" duration-ms="3090" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="loginOperation()[pri:0, instance:TestCaseRepo.TC_001Test@56620197]" started-at="2025-11-21T17:59:23 IST" name="loginOperation" finished-at="2025-11-21T17:59:23 IST" duration-ms="124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginOperation -->
+        <test-method signature="LE_001()[pri:0, instance:TestCaseRepo.TC_001Test@56620197]" started-at="2025-11-21T17:59:23 IST" name="LE_001" finished-at="2025-11-21T17:59:33 IST" duration-ms="9343" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[LE_001  Test method Started]]>
+            </line>
+            <line>
+              <![CDATA[LE_001Test method Successfully Executed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- LE_001 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:TestCaseRepo.TC_001Test@56620197]" started-at="2025-11-21T17:59:33 IST" name="logoutOperation" finished-at="2025-11-21T17:59:36 IST" duration-ms="3004" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestCaseRepo.TC_001Test@56620197]" started-at="2025-11-21T17:59:36 IST" name="closeBrowser" finished-at="2025-11-21T17:59:36 IST" duration-ms="166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="closeDBConnection()[pri:0, instance:TestCaseRepo.TC_001Test@56620197]" started-at="2025-11-21T17:59:36 IST" name="closeDBConnection" finished-at="2025-11-21T17:59:36 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDBConnection -->
+      </class> <!-- TestCaseRepo.TC_001Test -->
+    </test> <!-- Test2 -->
+  </suite> <!-- Suite -->
+</testng-results>
